@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Secrets & config
+.env
+.env.*
+
+# Generated model files (run notebook to regenerate)
+*.pkl
+*.joblib
+
+# Data
+*.csv
+gld_price_data.csv
+
+# Root-level generated plots (produced by notebook, excluded to keep repo clean)
+/eda_plots.png
+/model_evaluation.png
+/feature_importance.png
+
+# IDE / OS
+.DS_Store
+.idea/
+.vscode/
